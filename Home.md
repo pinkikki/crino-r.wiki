@@ -2,6 +2,12 @@
 クリノアールはUnityで開発している2DのRPGです。  
 ios/androidで楽しむ事ができるよう絶賛開発中です。
 
+### クリノアールの音楽
+○一部分だけ紹介（完成品ではありません。）
+[とあるお城の曲](http://pinkikki.jp/crino-r/music/f02s04001_castleGurakasu.wav)
+[とあるキャラの曲](http://pinkikki.jp/crino-r/music/mzk_tsuyoshiheart01.mp3)
+[とある場所を旅立つ時の曲](http://pinkikki.jp/crino-r/music/mzk_voyage_0908.mp3)
+
 ### クリノアールのイメージ
 ○街のシーン
 
